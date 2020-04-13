@@ -1,0 +1,938 @@
+microcolony	diet	start_date	observer	wt_old_pollen	Pollen_manipulated	Nectar_pot	Eggs_present	larvae_present	isolated_larvae	pupae	dead_workers	ejected_larvae	egg_cup	Note1	Note2
+1	100% pollen	2/22/2020	SU		a	a	a	a	0	0		0			
+1	100% pollen	2/23/2020	EE		a	x	a	a	0	0		0			
+1	100% pollen	2/24/2020	EE		a	x	a	a	0	0		0			
+1	100% pollen	2/25/2020	CC		a	x	a	a	0	0		0			
+1	100% pollen	2/26/2020	CC		a	x	a	a	0	0		0			
+1	100% pollen	2/27/2020	CC		x	x	a	a	0	0		0			
+1	100% pollen	2/28/2020	SU		a	x	x	x	0	0		0			
+1	100% pollen	3/1/2020	SU		x	a	x	x	5	0		0			
+1	100% pollen	3/2/2020	SU		x	x	x	x	6	0		0			
+1	100% pollen	3/5/2020	SU		x	x	x	x	8	0		0			
+1	100% pollen	3/6/2020	SU		x	x	x	x	8	0		0			
+1	100% pollen	3/7/2020	SU		x	x	x	x	8	0		0			
+1	100% pollen	3/8/2020	SU	1.778	x	x	x	x	9	0		1			
+1	100% pollen	3/9/2020	SU		x	a	x	x	9	0		0			
+1	100% pollen	3/23/2020	SU		x	x	x	x	7	0		0			
+2	100% gram	2/22/2020	SU		a	a	a	a	0	0		0			
+2	100% gram	2/23/2020	EE		x	a	a	a	0	0		0			
+2	100% gram	2/24/2020	EE		x	a	a	a	0	0		0			
+2	100% gram	2/25/2020	CC		a	a	a	a	0	0		0			
+2	100% gram	2/26/2020	CC		x	a	a	a	0	0		0			
+2	100% gram	2/27/2020	CC		x	a	a	a	0	0		0			
+2	100% gram	2/28/2020	SU		a	a	a	a	0	0		0			
+2	100% gram	3/1/2020	SU		a	a	a	a	0	0		0			
+2	100% gram	3/2/2020	SU		a	a	a	a	0	0		0			
+2	100% gram	3/5/2020	SU		x	x	a	a	0	0		0			
+2	100% gram	3/6/2020	SU		x	a	a	a	0	0		0			
+2	100% gram	3/7/2020	SU		a	a	a	a	0	0		0			
+2	100% gram	3/8/2020	SU		x	a	a	a	0	0		0			
+2	100% gram	3/9/2020	SU		x	a	a	a	0	0		0			
+2	100% gram	3/23/2020	SU		a	x	a	a	0	0		0			
+3	100% soy	2/22/2020	SU		a	a	a	a	0	0		0			
+3	100% soy	2/23/2020	EE		a	a	a	a	0	0		0			
+3	100% soy	2/24/2020	EE		a	a	a	a	0	0		0			
+3	100% soy	2/25/2020	CC		a	a	?	a	0	0		0			
+3	100% soy	2/26/2020	CC		a	a	a	a	0	0		0			
+3	100% soy	2/27/2020	CC		x	a	a	a	0	0		0			
+3	100% soy	2/28/2020	SU		a	a	a	a	0	0		0			
+3	100% soy	3/1/2020	SU		a	a	a	a	0	0		0			
+3	100% soy	3/2/2020	SU		a	a	a	a	0	0		1			
+3	100% soy	3/5/2020	SU		x	x	a	a	0	0		0			
+3	100% soy	3/6/2020	SU		x	a	a	a	0	0		0			
+3	100% soy	3/7/2020	SU		a	a	a	a	0	0		1			
+3	100% soy	3/8/2020	SU		x	a	a	a	0	0		1			
+3	100% soy	3/9/2020	SU		x	a	a	a	0	0		0			
+3	100% soy	3/23/2020	SU		a	a	a	a	0	0		0			
+4	3:1 pollen:gram	2/22/2020	SU		a	a	x	a	0	0		0			
+4	3:1 pollen:gram	2/23/2020	EE		x	x	a	a	0	0		0			
+4	3:1 pollen:gram	2/24/2020	EE		x	x	a	a	0	0		0			
+4	3:1 pollen:gram	2/25/2020	CC		x	x	a	a	0	0		0			
+4	3:1 pollen:gram	2/26/2020	CC		x	x	?	a	0	0		0			
+4	3:1 pollen:gram	2/27/2020	CC		x	x	x	x	0	0		0			
+4	3:1 pollen:gram	2/28/2020	SU		x	x	x	x	0	0		0			
+4	3:1 pollen:gram	3/1/2020	SU		x	x	x	x	8	0		0			
+4	3:1 pollen:gram	3/2/2020	SU		x	x	x	x	8	0		0			
+4	3:1 pollen:gram	3/4/2020	SU	1.87	x	x	x	x	8	0		0			
+4	3:1 pollen:gram	3/5/2020	SU		x	x	x	x	8	0		0			
+4	3:1 pollen:gram	3/6/2020	SU		x	x	x	x	8	0		0			egg not hatched 
+4	3:1 pollen:gram	3/7/2020	SU		x	x	x	x	8	0		0			egg not hatched 
+4	3:1 pollen:gram	3/8/2020	SU	1.89	x	x	x	x	9	0		0			
+4	3:1 pollen:gram	3/9/2020	SU		x	x	x	x	9	0		0			
+4	3:1 pollen:gram	3/23/2020	SU		x	x	x	x	8	0		0			
+5	3:1 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+5	3:1 pollen:soy	2/23/2020	EE		x	a	a	a	0	0		0			
+5	3:1 pollen:soy	2/24/2020	EE		x	a	a	a	0	0		0			
+5	3:1 pollen:soy	2/25/2020	CC		x	a	a	a	0	0		0			
+5	3:1 pollen:soy	2/26/2020	CC		x	a	a	a	0	0		0			
+5	3:1 pollen:soy	2/27/2020	CC		x	x	x	a	0	0		0			
+5	3:1 pollen:soy	2/28/2020	SU		x	x	a	a	0	0		0			
+5	3:1 pollen:soy	3/1/2020	SU		x	x	x	x	6	0		1			
+5	3:1 pollen:soy	3/2/2020	SU		x	x	x	x	6	0		0			
+5	3:1 pollen:soy	3/4/2020	SU	1.62	x	x	x	x	9	0		0			low humidity egg did ot hatched 
+5	3:1 pollen:soy	3/5/2020	SU		x	x	x	x	9	0		0			
+5	3:1 pollen:soy	3/6/2020	SU		x	x	x	x	9	0		0			
+5	3:1 pollen:soy	3/7/2020	SU		x	a	x	x	9	0		0			
+5	3:1 pollen:soy	3/8/2020	SU	1.824	x	a	x	x	10	0		0			
+5	3:1 pollen:soy	3/9/2020	SU		x	x	x	x	10	0		0			
+5	3:1 pollen:soy	3/23/2020	SU		x	x	x	x	7	0		0			
+6	1:3 pollen:gram	2/22/2020	SU		a	a	a	a	0	0		0			
+6	1:3 pollen:gram	2/23/2020	EE		a	a	a	a	0	0		0			
+6	1:3 pollen:gram	2/24/2020	EE		x	a	a	a	0	0		0			
+6	1:3 pollen:gram	2/25/2020	CC		x	a	a	a	0	0		0			
+6	1:3 pollen:gram	2/26/2020	CC		x	a	?	a	0	0		0			
+6	1:3 pollen:gram	2/27/2020	CC		a	a	a	a	0	0		0			
+6	1:3 pollen:gram	2/28/2020	SU		a	a	a	a	0	0		0			
+6	1:3 pollen:gram	3/1/2020	SU		a	a	a	a	0	0		0			
+6	1:3 pollen:gram	3/2/2020	SU		a	a	a	a	0	0		0			
+6	1:3 pollen:gram	3/4/2020	SU	1.81	a	a	a	a	0	0		0			
+6	1:3 pollen:gram	3/5/2020	SU		a	a	a	a	0	0		0			
+6	1:3 pollen:gram	3/6/2020	SU		x	a	a	a	0	0		0			
+6	1:3 pollen:gram	3/7/2020	SU		x	a	a	a	0	0		0			
+6	1:3 pollen:gram	3/8/2020	SU		a	a	a	a	0	0		1			
+6	1:3 pollen:gram	3/9/2020	SU		a	a	a	a	0	0		0			
+6	1:3 pollen:gram	3/23/2020	SU		a	a	a	a	0	0		0			
+7	100% pollen	2/22/2020	SU		a	a	a	a	0	0		0			
+7	100% pollen	2/23/2020	EE		a	a	a	a	0	0		0			
+7	100% pollen	2/24/2020	EE		a	a	a	a	0	0		0			
+7	100% pollen	2/25/2020	CC		a	a	a	a	0	0		0			
+7	100% pollen	2/26/2020	CC		a	a	a	x	0	0		0			
+7	100% pollen	2/27/2020	CC		a	a	a	a	0	0		0			
+7	100% pollen	2/28/2020	SU		a	a	a	a	0	0		0			
+7	100% pollen	3/1/2020	SU		x	a	a	a	0	0		0			
+7	100% pollen	3/2/2020	SU		x	a	a	x	2	0		0			
+7	100% pollen	3/4/2020	SU		x	a	a	x	0	0		0		larvae present?	old ball not changed
+7	100% pollen	3/5/2020	SU		x	a	a	x	0	0		0		larvae present?	
+7	100% pollen	3/6/2020	SU		x	a	a	a	0	0		0			
+7	100% pollen	3/7/2020	SU		x	a	a	a	0	0		0			
+7	100% pollen	3/8/2020	SU	1.429	x	x	a	x	0	0		0		larvae present?	
+7	100% pollen	3/9/2020	SU		x	x	a	x	0	0		0		larvae present?	
+7	100% pollen	3/23/2020	SU		x	a	a	x	0	0		0			
+8	100% gram	2/22/2020	SU		a	a	a	a	0	0		0			
+8	100% gram	2/23/2020	EE		a	x	a	a	0	0		0			
+8	100% gram	2/24/2020	EE		x	x	a	a	0	0		0			
+8	100% gram	2/25/2020	CC		x	a	a	a	0	0		0			
+8	100% gram	2/26/2020	CC		x	a	?	a	0	0		0			
+8	100% gram	2/27/2020	CC		x	x	a	a	0	0		0			
+8	100% gram	2/28/2020	SU		a	x	a	a	0	0		0			
+8	100% gram	3/1/2020	SU		x	x	x	x	0	0		0			
+8	100% gram	3/2/2020	SU		x	a	x	x	0	0		0		larvae present?	
+8	100% gram	3/4/2020	SU	1.76	a	a	x	a	0	0		0			
+8	100% gram	3/5/2020	SU		a	a	x	a	0	0		0			
+8	100% gram	3/6/2020	SU		x	a	a	x	0	0		0		larvae present?	
+8	100% gram	3/7/2020	SU		a	a	a	a	0	0		0			
+8	100% gram	3/8/2020	SU	1.781	a	a	a	a	0	0		0			
+8	100% gram	3/9/2020	SU		x	a	a	a	0	0		1			
+8	100% gram	3/23/2020	SU		x	x	x	x	0	0		0		larvae present?	
+9	100% soy	2/22/2020	SU		a	a	a	a	0	0		0			
+9	100% soy	2/23/2020	EE		a	x	a	a	0	0		0			
+9	100% soy	2/24/2020	EE		a	x	a	a	0	0		0			
+9	100% soy	2/25/2020	CC		a	x	a	a	0	0		0			
+9	100% soy	2/26/2020	CC		x	x	x	x	0	0		0			
+9	100% soy	2/27/2020	CC		x	x	?	a	0	0		0			
+9	100% soy	2/28/2020	SU		a	x	a	a	0	0		0			
+9	100% soy	3/1/2020	SU		x	a	x	x	5	0		0			
+9	100% soy	3/2/2020	SU		x	x	x	x	6	0		0			
+9	100% soy	3/4/2020	SU	1.762	x	x	x	x	6	0		0			
+9	100% soy	3/5/2020	SU		x	x	x	x	6	0		0			
+9	100% soy	3/6/2020	SU		x	x	x	x	6	0		0			
+9	100% soy	3/7/2020	SU		x	x	x	x	6	0		0			
+9	100% soy	3/8/2020	SU	1.791	x	x	x	x	6	0		0			
+9	100% soy	3/9/2020	SU		x	a	x	x	6	0		0			
+9	100% soy	3/23/2020	SU		x	x	x	x	6	0		0			
+10	3:1 pollen:gram	2/22/2020	SU		a	a	a	a	0	0		0			
+10	3:1 pollen:gram	2/23/2020	EE		x	a	a	a	0	0		0			
+10	3:1 pollen:gram	2/24/2020	EE		x	a	a	a	0	0		0			
+10	3:1 pollen:gram	2/25/2020	CC		x	a	a	a	0	0		0			
+10	3:1 pollen:gram	2/26/2020	CC		x	a	a	a	0	0		0			
+10	3:1 pollen:gram	2/27/2020	CC		x	a	x	a	0	0		0			
+10	3:1 pollen:gram	2/28/2020	SU		a	n	x	x	0	0		0			
+10	3:1 pollen:gram	3/1/2020	SU		x	x	x	x	8	0		1			
+10	3:1 pollen:gram	3/2/2020	SU		x	a	x	x	8	0		0			
+10	3:1 pollen:gram	3/4/2020	SU	1.856	x	x	x	x	8	0		0			
+10	3:1 pollen:gram	3/5/2020	SU		x	x	x	x	9	0		0			
+10	3:1 pollen:gram	3/6/2020	SU		x	x	x	x	9	0		0			
+10	3:1 pollen:gram	3/7/2020	SU		x	x	x	x	9	0		0			
+10	3:1 pollen:gram	3/8/2020	SU		x	x	x	x	10	0		0			eggs on new ball
+10	3:1 pollen:gram	3/9/2020	SU		x	x	x	x	11	0		0			
+10	3:1 pollen:gram	3/23/2020	SU		x	a	x	x	8	0		0			
+11	3:1 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+11	3:1 pollen:soy	2/23/2020	EE		a	a	a	a	0	0		0			
+11	3:1 pollen:soy	2/24/2020	EE		x	a	a	a	0	0		0			
+11	3:1 pollen:soy	2/25/2020	CC		x	a	a	a	0	0		0			
+11	3:1 pollen:soy	2/26/2020	CC		x	a	a	a	0	0		0			
+11	3:1 pollen:soy	2/27/2020	CC		x	a	a	a	0	0		0			
+11	3:1 pollen:soy	2/28/2020	SU		x	a	x	x	0	0		0			
+11	3:1 pollen:soy	3/1/2020	SU		x	x	a	x	5	0		0			
+11	3:1 pollen:soy	3/2/2020	SU		x	x	x	x	5	0		0			
+11	3:1 pollen:soy	3/4/2020	SU	1.704	x	x	x	x	8	0		0			
+11	3:1 pollen:soy	3/5/2020	SU		x	x	x	x	9	0		0			
+11	3:1 pollen:soy	3/6/2020	SU		x	x	x	x	9	0		0			
+11	3:1 pollen:soy	3/7/2020	SU		x	x	x	x	9	0		0			
+11	3:1 pollen:soy	3/8/2020	SU	1.868	x	x	x	x	9	0		0			
+11	3:1 pollen:soy	3/9/2020	SU		x	x	x	x	9	0		1			
+11	3:1 pollen:soy	3/23/2020	SU		x	a	x	x	6	0		0			
+12	1:3 pollen:gram	2/22/2020	SU		a	x	a	a	0	0		0			
+12	1:3 pollen:gram	2/23/2020	EE		a	a	x	a	0	0		0			
+12	1:3 pollen:gram	2/24/2020	EE		x	x	x	a	0	0		0		old pollen left because eggs	
+12	1:3 pollen:gram	2/25/2020	CC		x	a	x	a	0	0		0			
+12	1:3 pollen:gram	2/26/2020	CC		x	x	x	a	0	0		0			
+12	1:3 pollen:gram	2/27/2020	CC		x	x	x	a	0	0		0			
+12	1:3 pollen:gram	2/28/2020	SU		x	x	x	x	0	0		0			
+12	1:3 pollen:gram	3/1/2020	SU		x	x	x	x	4	0		0			
+12	1:3 pollen:gram	3/2/2020	SU		x	a	x	x	4	0		0			
+12	1:3 pollen:gram	3/4/2020	SU		x	x	x	x	4	0		0			old ball not changed
+12	1:3 pollen:gram	3/5/2020	SU		x	x	x	x	4	0		0			
+12	1:3 pollen:gram	3/6/2020	SU		x	x	x	x	4	0		0			
+12	1:3 pollen:gram	3/7/2020	SU		x	x	x	x	5	0		0			
+12	1:3 pollen:gram	3/8/2020	SU	1.781	x	x	x	x	5	0		0			
+12	1:3 pollen:gram	3/9/2020	SU		x	x	x	x	5	0		0			
+12	1:3 pollen:gram	3/23/2020	SU		x	a	x	x	4	0		0			
+13	100% pollen	2/22/2020	SU		a	x	a	a	0	0		0			
+13	100% pollen	2/23/2020	EE		x	x	a	a	0	0		0			
+13	100% pollen	2/24/2020	EE		x	x	x	a	0	0		0	x	old pollen left because eggs	
+13	100% pollen	2/25/2020	CC		x	x	x	a	0	0		0			
+13	100% pollen	2/26/2020	CC		x	x	x	x	0	0		0			
+13	100% pollen	2/27/2020	CC		x	x	x	x	0	0		0			
+13	100% pollen	2/28/2020	SU		x	x	x	x	0	0		0			
+13	100% pollen	3/1/2020	SU		x	x	x	x	11	0		0			
+13	100% pollen	3/2/2020	SU		x	a	x	x	11	0		0			
+13	100% pollen	3/4/2020	SU	1.703	x	x	x	x	12	0		0			
+13	100% pollen	3/5/2020	SU		x	x	x	x	12	0		0			
+13	100% pollen	3/6/2020	SU		x	x	x	x	12	0		0			
+13	100% pollen	3/7/2020	SU		x	x	x	x	13	0		0			
+13	100% pollen	3/8/2020	SU		x	x	x	x	13	1		0			old ball not removed
+13	100% pollen	3/9/2020	SU		x	x	x	x	13	1		1			
+13	100% pollen	3/23/2020	SU		x	a	x	x	12	0		0			
+14	100% gram	2/22/2020	SU		a	a	a	a	0	0		0			
+14	100% gram	2/23/2020	EE		a	x	a	a	0	0		0			
+14	100% gram	2/24/2020	EE		a	a	a	a	0	0		0			
+14	100% gram	2/25/2020	CC		a	x	a	a	0	0		0			
+14	100% gram	2/26/2020	CC		a	x	a	a	0	0		0			
+14	100% gram	2/27/2020	CC		x	x	a	a	0	0		0			
+14	100% gram	2/28/2020	SU		a	x	a	a	0	0		0			
+14	100% gram	3/1/2020	SU		x	a	x	a	0	0		0			
+14	100% gram	3/2/2020	SU		x	a	x	a	0	0		1			
+14	100% gram	3/4/2020	SU	1.79	x	a	x	a	0	0		0			
+14	100% gram	3/5/2020	SU		x	a	a	a	0	0		0			
+14	100% gram	3/23/2020	SU		a	a	x	a	0	0		0			
+15	100% soy	2/22/2020	SU		a	x	a	a	0	0		0			
+15	100% soy	2/23/2020	EE		a	x	x	a	0	0		0			
+15	100% soy	2/24/2020	EE		a	x	a	a	0	0		0			
+15	100% soy	2/25/2020	CC		a	x	a	a	0	0		0			
+15	100% soy	2/26/2020	CC		x	x	a	a	0	0		0			
+15	100% soy	2/27/2020	CC		x	x	a	a	0	0		0			
+15	100% soy	2/28/2020	SU		a	x	a	a	0	0		0			
+15	100% soy	3/1/2020	SU		x	n	x	x	1	0		0			
+15	100% soy	3/2/2020	SU		x	a	x	x	1	0		0			
+15	100% soy	3/4/2020	SU	1.835	x	a	x	x	2	0		0			
+15	100% soy	3/5/2020	SU		x	x	x	x	3	0		0			
+15	100% soy	3/6/2020	SU		x	x	x	x	3	0		1			
+15	100% soy	3/7/2020	SU		x	a	x	x	3	0		0			
+15	100% soy	3/8/2020	SU	1.81	x	a	x	x	3	0		1			
+15	100% soy	3/9/2020	SU		x	a	x	x	3	0		1			
+15	100% soy	3/23/2020	SU		x	a	x	x	2	0		0			
+16	3:1 pollen:gram	2/22/2020	SU		a	x	a	a	0	0		0			
+16	3:1 pollen:gram	2/23/2020	EE		a	x	x	a	0	0		0			
+16	3:1 pollen:gram	2/24/2020	EE		x	x	x	a	0	0		0		old pollen left because eggs	
+16	3:1 pollen:gram	2/25/2020	CC		x	x	x	x	0	0		0			
+16	3:1 pollen:gram	2/26/2020	CC		x	x	x	x	0	0		0			
+16	3:1 pollen:gram	2/27/2020	CC		x	x	x	x	0	0		0			
+16	3:1 pollen:gram	2/28/2020	SU		a	x	x	x	0	0		0			
+16	3:1 pollen:gram	3/1/2020	SU		x	x	x	x	6	0		1			
+16	3:1 pollen:gram	3/2/2020	SU		x	a	x	x	7	0		0			
+16	3:1 pollen:gram	3/4/2020	SU	1.713	x	x	x	x	9	0		0			
+16	3:1 pollen:gram	3/5/2020	SU		x	x	x	x	9	0		0			
+16	3:1 pollen:gram	3/6/2020	SU		x	x	x	x	10	0		0			
+16	3:1 pollen:gram	3/7/2020	SU		x	x	x	x	11	0		0			
+16	3:1 pollen:gram	3/8/2020	SU	1.699	x	x	x	x	11	0		0			
+16	3:1 pollen:gram	3/9/2020	SU		x	x	x	x	12	0		0			
+16	3:1 pollen:gram	3/23/2020	SU		x	x	x	x	8	0		0			
+17	3:1 pollen:soy	2/22/2020	SU		a	x	a	a	0	0		0			
+17	3:1 pollen:soy	2/23/2020	EE		x	a	a	a	0	0		0			
+17	3:1 pollen:soy	2/24/2020	EE		x	a	x	a	0	0		0	x	old pollen left because eggs	
+17	3:1 pollen:soy	2/25/2020	CC		x	a	x	x	0	0		0			
+17	3:1 pollen:soy	2/26/2020	CC		x	x	x	x	0	0		0			
+17	3:1 pollen:soy	2/27/2020	CC		x	x	x	x	0	0		0			
+17	3:1 pollen:soy	2/28/2020	SU		a	x	x	x	0	0		0			
+17	3:1 pollen:soy	3/1/2020	SU		x	x	x	x	8	0		0			
+17	3:1 pollen:soy	3/2/2020	SU		x	a	x	x	8	0		0			
+17	3:1 pollen:soy	3/4/2020	SU		x	a	x	x	8	0		0			old ball not changed
+17	3:1 pollen:soy	3/5/2020	SU		x	x	x	x	9	0		0			
+17	3:1 pollen:soy	3/6/2020	SU		x	x	x	x	9	0		0			
+17	3:1 pollen:soy	3/7/2020	SU		x	x	x	x	9	0		0			
+17	3:1 pollen:soy	3/8/2020	SU	1.83	x	x	x	x	10	0		0			
+17	3:1 pollen:soy	3/9/2020	SU		x	x	x	x	11	0		0			
+17	3:1 pollen:soy	3/23/2020	SU		x	x	x	x	8	0		0			
+18	1:3 pollen:gram	2/22/2020	SU		a	x	a	a	0	0		0			
+18	1:3 pollen:gram	2/23/2020	EE		a	x	x	a	0	0		0			
+18	1:3 pollen:gram	2/24/2020	EE		x	x	x	a	0	0		0		old pollen left because eggs	
+18	1:3 pollen:gram	2/25/2020	CC		x	x	x	a	0	0		0			
+18	1:3 pollen:gram	2/26/2020	CC		x	x	x	a	0	0		0			
+18	1:3 pollen:gram	2/27/2020	CC		x	x	x	a	0	0		0			
+18	1:3 pollen:gram	2/28/2020	SU		x	x	x	x	0	0		0			
+18	1:3 pollen:gram	3/1/2020	SU		x	x	x	x	4	0		0			
+18	1:3 pollen:gram	3/2/2020	SU		x	a	x	x	4	0		0			
+18	1:3 pollen:gram	3/4/2020	SU	1.735	x	x	x	x	4	0		0			
+18	1:3 pollen:gram	3/5/2020	SU		x	x	x	x	5	0		0			
+18	1:3 pollen:gram	3/6/2020	SU		x	x	x	x	6	0		0			
+18	1:3 pollen:gram	3/7/2020	SU		x	x	x	x	6	0		0			
+18	1:3 pollen:gram	3/8/2020	SU	1.745	x	x	x	x	6	0		0			
+18	1:3 pollen:gram	3/9/2020	SU		x	x	x	x	7	0		0			
+18	1:3 pollen:gram	3/23/2020	SU		x	a	x	x	4	0		0			
+19	100% pollen	2/22/2020	SU		a	x	a	a	0	0		0			
+19	100% pollen	2/23/2020	EE		x	a	a	a	0	0		0			
+19	100% pollen	2/24/2020	EE		a	a	a	a	0	0		0			
+19	100% pollen	2/25/2020	CC		x	x	x	x	0	0		0			
+19	100% pollen	2/26/2020	CC		x	x	x	x	0	0		0			
+19	100% pollen	2/27/2020	CC		x	x	x	x	0	0		0			
+19	100% pollen	2/28/2020	SU		a	x	x	x	0	0		0			
+19	100% pollen	3/1/2020	SU		x	x	x	x	8	0		0			
+19	100% pollen	3/2/2020	SU		x	a	x	x	9	0		0			
+19	100% pollen	3/4/2020	SU	1.56	x	x	x	x	10	0		0			
+19	100% pollen	3/5/2020	SU		x	x	x	x	10	0		0			
+19	100% pollen	3/6/2020	SU		x	x	x	x	11	0		0			
+19	100% pollen	3/7/2020	SU		x	x	x	x	12	0		0			
+19	100% pollen	3/8/2020	SU	1.725	x	x	x	x	12	1		0			
+19	100% pollen	3/9/2020	SU		x	x	x	x	12	2	1	0			
+19	100% pollen	3/23/2020	SU		x	a	x	x	9	0		0			
+20	100% gram	2/22/2020	SU		a	a	a	a	0	0		0			
+20	100% gram	2/23/2020	EE		a	x	x	a	0	0		0			
+20	100% gram	2/24/2020	EE		a	a	x	a	0	0		0	x	old pollen left because eggs	
+20	100% gram	2/25/2020	CC		x	x	x	x	0	0		0			
+20	100% gram	2/26/2020	CC		x	x	x	x	0	0		0			
+20	100% gram	2/27/2020	CC		x	x	x	x	0	0		0			
+20	100% gram	2/28/2020	SU		a	x	x	x	0	0		0			
+20	100% gram	3/1/2020	SU		x	x	x	x	4	0		0			
+20	100% gram	3/2/2020	SU		x	a	x	x	4	0		0			
+20	100% gram	3/4/2020	SU		x	x	x	x	4	0		0			old ball not changed
+20	100% gram	3/5/2020	SU		x	x	x	x	5	0		0			
+20	100% gram	3/6/2020	SU		x	x	x	x	5	0		0			
+20	100% gram	3/7/2020	SU		x	x	x	x	5	0		0			
+20	100% gram	3/8/2020	SU	1.913	x	x	x	x	5	0		0			
+20	100% gram	3/9/2020	SU		x	x	x	x	5	0		0			
+20	100% gram	3/23/2020	SU		x	a	x	x	4	0		0			
+21	100% soy	2/22/2020	SU		a	a	a	a	0	0		0			
+21	100% soy	2/23/2020	EE		x	a	a	a	0	0		0			
+21	100% soy	2/24/2020	EE		a	x	a	a	0	0		0		old pollen left because nectar pot	
+21	100% soy	2/25/2020	CC		a	a	a	a	0	0		0			
+21	100% soy	2/26/2020	CC		x	a	a	a	0	0		0			
+21	100% soy	2/27/2020	CC		a	a	a	a	0	0		0			
+21	100% soy	2/28/2020	SU		a	a	a	a	0	0		0			
+21	100% soy	3/1/2020	SU		x	a	a	x	0	0		0			
+21	100% soy	3/2/2020	SU		x	a	a	x	0	0		0		larvae present?	
+21	100% soy	3/4/2020	SU	1.73	a	a	a	a	0	0		1			
+21	100% soy	3/5/2020	SU		x	a	a	a	0	0		0			
+21	100% soy	3/6/2020	SU		x	a	a	a	0	0		0			
+21	100% soy	3/7/2020	SU		x	a	a	a	0	0		0			
+21	100% soy	3/8/2020	SU	1.779	x	a	a	a	0	0		0			
+21	100% soy	3/9/2020	SU		x	a	a	a	0	0		1			
+21	100% soy	3/23/2020	SU		a	a	a	a	0	0		0			
+22	3:1 pollen:gram	2/22/2020	SU		a	x	a	a	0	0		0			
+22	3:1 pollen:gram	2/23/2020	EE		x	x	a	a	0	0		0			
+22	3:1 pollen:gram	2/24/2020	EE		x	x	a	a	0	0		0		old pollen left because nectar pot	
+22	3:1 pollen:gram	2/25/2020	CC		x	x	x	x	0	0		0			
+22	3:1 pollen:gram	2/26/2020	CC		x	x	x	x	0	0		0			
+22	3:1 pollen:gram	2/27/2020	CC		x	x	x	x	0	0		0			
+22	3:1 pollen:gram	2/28/2020	SU		x	x	x	x	0	0		0			
+22	3:1 pollen:gram	3/1/2020	SU		x	x	x	x	15	0		0			
+22	3:1 pollen:gram	3/2/2020	SU		x	x	x	x	16	0		0			
+22	3:1 pollen:gram	3/4/2020	SU	1.763	x	x	x	x	17	0		0			old ball not changed
+22	3:1 pollen:gram	3/5/2020	SU		x	x	x	x	17	0		0			
+22	3:1 pollen:gram	3/6/2020	SU		x	x	x	x	17	0		0			
+22	3:1 pollen:gram	3/7/2020	SU		x	x	x	x	17	0		0			
+22	3:1 pollen:gram	3/8/2020	SU	1.538	x	x	x	x	17	0		0			
+22	3:1 pollen:gram	3/9/2020	SU		x	x	x	x	18	3	1	0			
+22	3:1 pollen:gram	3/23/2020	SU		x	a	x	x	16	0		0			
+23	3:1 pollen:soy	2/22/2020	SU		a	x	a	a	0	0		0			
+23	3:1 pollen:soy	2/23/2020	EE		x	x	a	a	0	0		0			
+23	3:1 pollen:soy	2/24/2020	EE		x	x	x	a	0	0		0		old pollen left because eggs	
+23	3:1 pollen:soy	2/25/2020	CC		x	x	x	x	0	0		0			
+23	3:1 pollen:soy	2/26/2020	CC		x	x	x	x	0	0		0			
+23	3:1 pollen:soy	2/27/2020	CC		x	x	x	x	0	0		0			
+23	3:1 pollen:soy	2/28/2020	SU		x	x	x	x	0	0		0			
+23	3:1 pollen:soy	3/1/2020	SU		x	x	x	x	8	0		0			
+23	3:1 pollen:soy	3/2/2020	SU		x	x	x	x	8	0		0			
+23	3:1 pollen:soy	3/4/2020	SU	1.726	x	x	x	x	12	0		0			
+23	3:1 pollen:soy	3/5/2020	SU		x	x	x	x	13	0		0			
+23	3:1 pollen:soy	3/6/2020	SU		x	x	x	x	13	0		1			
+23	3:1 pollen:soy	3/7/2020	SU		x	x	x	x	13	0		0			
+23	3:1 pollen:soy	3/8/2020	SU	1.819	x	x	x	x	13	0		0			
+23	3:1 pollen:soy	3/9/2020	SU		x	x	x	x	13	1		0			
+23	3:1 pollen:soy	3/23/2020	SU		x	x	x	x	10	0		0			
+24	1:3 pollen:gram	2/22/2020	SU		a	a	a	a	0	0		0			
+24	1:3 pollen:gram	2/23/2020	EE		x	x	a	a	0	0		0			
+24	1:3 pollen:gram	2/24/2020	EE		x	x	?	a	0	0		0	x	old pollen left because eggs	
+24	1:3 pollen:gram	2/25/2020	CC		x	x	x	a	0	0		0			
+24	1:3 pollen:gram	2/26/2020	CC		x	x	?	a	0	0		0			
+24	1:3 pollen:gram	2/27/2020	CC		x	x	a	a	0	0		0			
+24	1:3 pollen:gram	2/28/2020	SU		x	x	x	x	0	0		0			
+24	1:3 pollen:gram	3/1/2020	SU		x	x	x	x	5	0		0			
+24	1:3 pollen:gram	3/2/2020	SU		x	a	x	x	6	0		0			
+24	1:3 pollen:gram	3/4/2020	SU	1.901	x	x	x	x	6	0		0			
+24	1:3 pollen:gram	3/5/2020	SU		x	x	x	x	6	0		0			
+24	1:3 pollen:gram	3/6/2020	SU		x	x	x	x	6	0		0			
+24	1:3 pollen:gram	3/7/2020	SU		x	x	x	x	6	0		0			
+24	1:3 pollen:gram	3/8/2020	SU	1.806	x	x	x	x	6	0		0			
+24	1:3 pollen:gram	3/9/2020	SU		x	x	x	x	6	0		0			
+24	1:3 pollen:gram	3/23/2020	SU		x	a	x	x	6	0		0			
+25	1:3 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+25	1:3 pollen:soy	2/23/2020	EE		a	a	a	a	0	0	1	0			
+25	1:3 pollen:soy	2/24/2020	EE		a	a	a	a	0	0		0			
+25	1:3 pollen:soy	2/25/2020	CC		x	a	a	a	0	0		0			
+25	1:3 pollen:soy	2/26/2020	CC		a	a	a	a	0	0		0			
+25	1:3 pollen:soy	2/27/2020	CC		a	a	a	a	0	0		0			
+25	1:3 pollen:soy	2/28/2020	SU		a	a	a	a	0	0		0			
+25	1:3 pollen:soy	3/1/2020	SU		a	a	a	a	0	0		0			
+25	1:3 pollen:soy	3/2/2020	SU		x	a	a	a	0	0		0			
+25	1:3 pollen:soy	3/4/2020	SU	1.77	a	a	a	a	0	0		0			
+25	1:3 pollen:soy	3/5/2020	SU		x	x	a	a	0	0		0			
+25	1:3 pollen:soy	3/6/2020	SU		x	a	a	a	0	0		1			
+25	1:3 pollen:soy	3/7/2020	SU		x	a	a	a	0	0		0			
+25	1:3 pollen:soy	3/8/2020	SU		x	a	a	a	0	0		0			old ball not removed
+25	1:3 pollen:soy	3/9/2020	SU		x	a	a	a	0	0		0			
+25	1:3 pollen:soy	3/23/2020	SU		a	a	a	a	0	0		0			
+26	1:3 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+26	1:3 pollen:soy	2/23/2020	EE		x	a	a	a	0	0		0			
+26	1:3 pollen:soy	2/24/2020	EE		x	a	a	a	0	0		0			
+26	1:3 pollen:soy	2/25/2020	CC		x	a	a	a	0	0		0			
+26	1:3 pollen:soy	2/26/2020	CC		x	a	a	a	0	0		0			
+26	1:3 pollen:soy	2/27/2020	CC		x	a	a	a	0	0		0			
+26	1:3 pollen:soy	2/28/2020	SU		a	x	a	a	0	0		0			
+26	1:3 pollen:soy	3/1/2020	SU		x	a	x	x	2	0		0			
+26	1:3 pollen:soy	3/2/2020	SU		x	a	a	x	2	0		0			
+26	1:3 pollen:soy	3/4/2020	SU	1.73	x	x	a	x	2	0		0			
+26	1:3 pollen:soy	3/5/2020	SU		x	x	a	x	2	0		0			
+26	1:3 pollen:soy	3/6/2020	SU		x	a	a	x	2	0		0			
+26	1:3 pollen:soy	3/7/2020	SU		x	a	a	x	2	0		0			
+26	1:3 pollen:soy	3/8/2020	SU		x	a	a	x	2	0		0			old ball not removed
+26	1:3 pollen:soy	3/9/2020	SU		x	a	a	x	2	0		1			
+26	1:3 pollen:soy	3/23/2020	SU		x	x	a	x	2	0		0			
+27	1:3 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+27	1:3 pollen:soy	2/23/2020	EE		x	a	a	a	0	0	1	0			
+27	1:3 pollen:soy	2/24/2020	EE		a	a	a	a	0	0		0			
+27	1:3 pollen:soy	2/25/2020	CC		x	a	a	a	0	0		0			
+27	1:3 pollen:soy	2/26/2020	CC		x	a	a	a	0	0		0			
+27	1:3 pollen:soy	2/27/2020	CC		x	a	a	a	0	0		0			
+27	1:3 pollen:soy	2/28/2020	SU		x	a	a	a	0	0		0			
+27	1:3 pollen:soy	3/1/2020	SU		x	x	a	x	0	0		0		larvae present?	
+27	1:3 pollen:soy	3/2/2020	SU		x	a	a	x	0	0		0		larvae present?	
+27	1:3 pollen:soy	3/4/2020	SU	1.722	x	x	a	x	0	0		0		larvae present?	
+27	1:3 pollen:soy	3/5/2020	SU		x	x	x	x	0	0		0			
+27	1:3 pollen:soy	3/6/2020	SU		x	x	a	a	0	0		0			
+27	1:3 pollen:soy	3/7/2020	SU		x	a	a	a	0	0		0			
+27	1:3 pollen:soy	3/8/2020	SU	1.695	x	x	a	a	0	0		0			
+27	1:3 pollen:soy	3/9/2020	SU		x	a	a	a	0	0		0			
+27	1:3 pollen:soy	3/23/2020	SU		x	a	a	x	0	0		0		larvae present?	
+28	1:3 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+28	1:3 pollen:soy	2/23/2020	EE		x	a	a	a	0	0		0			
+28	1:3 pollen:soy	2/24/2020	EE		x	x	x	a	0	0		0		old pollen left because eggs	
+28	1:3 pollen:soy	2/25/2020	CC		x	x	x	a	0	0		0			
+28	1:3 pollen:soy	2/26/2020	CC		x	x	x	x	0	0		0			
+28	1:3 pollen:soy	2/27/2020	CC		x	x	x	x	0	0		0			
+28	1:3 pollen:soy	2/28/2020	SU		x	x	x	x	0	0		0			
+28	1:3 pollen:soy	3/1/2020	SU		x	x	x	x	3	0		0			
+28	1:3 pollen:soy	3/2/2020	SU		x	a	x	x	3	0		0			
+28	1:3 pollen:soy	3/4/2020	SU		x	x	x	x	3	0		0			
+28	1:3 pollen:soy	3/5/2020	SU		x	x	a	x	3	0		0			
+28	1:3 pollen:soy	3/6/2020	SU		x	x	a	x	3	0		0			
+28	1:3 pollen:soy	3/7/2020	SU		x	x	a	x	3	0		0			
+28	1:3 pollen:soy	3/8/2020	SU		x	x	x	x	3	0		0			old ball not removed
+28	1:3 pollen:soy	3/9/2020	SU		x	x	x	x	3	0		1			
+28	1:3 pollen:soy	3/23/2020	SU		x	x	x	x	3	0		0			
+29	100% pollen	2/22/2020	SU		a	a	a	a	0	0		0			
+29	100% pollen	2/23/2020	EE		x	a	a	a	0	0		0			
+29	100% pollen	2/24/2020	EE		x	x	x	a	0	0		0		old pollen left because eggs	
+29	100% pollen	2/25/2020	CC		x	x	x	a	0	0		0			
+29	100% pollen	2/26/2020	CC		x	x	x	x	0	0		0			
+29	100% pollen	2/27/2020	CC		x	x	x	x	0	0		0			
+29	100% pollen	2/28/2020	EE		a	x	x	x	0	0		0			
+29	100% pollen	3/1/2020	SU	1.464	x	x	a	x	5	0		0			
+29	100% pollen	3/2/2020	SU		x	x	x	x	5	0		0			
+29	100% pollen	3/4/2020	SU		x	x	x	x	7	0		0			
+29	100% pollen	3/5/2020	SU	1.704	x	x	x	x	8	0		0			
+29	100% pollen	3/6/2020	SU		x	x	x	x	8	0		0			
+29	100% pollen	3/7/2020	SU		x	x	x	x	8	0		0			
+29	100% pollen	3/8/2020	SU		x	x	x	x	9	0		0			
+29	100% pollen	3/9/2020	SU	1.778	x	x	x	x	10	0		0			
+29	100% pollen	3/23/2020	SU		x	x	x	x	6	0		0			
+30	100% gram	2/22/2020	SU		a	a	a	a	0	0		0			
+30	100% gram	2/23/2020	EE		a	a	a	a	0	0		0			
+30	100% gram	2/24/2020	EE		a	x	a	a	0	0		0			
+30	100% gram	2/25/2020	CC		a	x	a	a	0	0		0			
+30	100% gram	2/26/2020	CC		x	x	a	a	0	0		0			
+30	100% gram	2/27/2020	CC		x	x	a	a	0	0		0			
+30	100% gram	2/28/2020	EE		a	x	a	a	0	0		0			
+30	100% gram	3/1/2020	SU		x	a	a	a	0	0		0			old ball was not removed 
+30	100% gram	3/2/2020	SU		x	a	x	a	0	0		0			
+30	100% gram	3/4/2020	SU		x	x	x	x	0	0		0		larvae present?	
+30	100% gram	3/5/2020	SU	1.788	x	x	x	x	0	0		0		larvae present?	
+30	100% gram	3/6/2020	SU		x	x	x	x	0	0		0		larvae present?	
+30	100% gram	3/7/2020	SU		x	a	x	x	0	0		0		larvae present?	
+30	100% gram	3/8/2020	SU		x	a	x	x	0	0		1		larvae present?	
+30	100% gram	3/9/2020	SU	1.845	x	a	x	x	1	0		1			
+30	100% gram	3/23/2020	SU		a	a	x	x	0	0		0		larvae present?	
+31	100% soy	2/22/2020	SU		a	a	a	a	0	0		0			
+31	100% soy	2/23/2020	EE		a	a	a	a	0	0		0			
+31	100% soy	2/24/2020	EE		a	a	a	a	0	0		0			
+31	100% soy	2/25/2020	CC		x	a	a	a	0	0		0			
+31	100% soy	2/26/2020	CC		x	a	a	a	0	0		0			
+31	100% soy	2/27/2020	CC		x	a	a	a	0	0		0			
+31	100% soy	2/28/2020	EE		a	a	a	a	0	0		0			
+31	100% soy	3/1/2020	SU	1.722	x	a	a	a	0	0		0			
+31	100% soy	3/2/2020	SU		a	a	a	a	0	0		0			
+31	100% soy	3/4/2020	SU		x	a	a	a	0	0		0			
+31	100% soy	3/5/2020	SU	1.795	x	a	a	a	0	0		0			
+31	100% soy	3/6/2020	SU		x	a	a	a	0	0		0			
+31	100% soy	3/7/2020	SU		x	a	a	a	0	0		0			
+31	100% soy	3/8/2020	SU		x	a	a	a	0	0		1			
+31	100% soy	3/9/2020	SU		x	a	a	a	0	0		1			old ball not removed
+31	100% soy	3/23/2020	SU		a	a	a	a	0	0		0			
+32	3:1 pollen:gram	2/22/2020	SU		a	a	a	a	0	0		0			
+32	3:1 pollen:gram	2/23/2020	EE		x	a	a	a	0	0		0			
+32	3:1 pollen:gram	2/24/2020	EE		x	a	x	a	0	0		0	x		
+32	3:1 pollen:gram	2/25/2020	CC		x	a	x	a	0	0		0		old pollen left: eggs	
+32	3:1 pollen:gram	2/26/2020	CC		x	x	x	a	0	0		0			
+32	3:1 pollen:gram	2/27/2020	CC		x	a	x	a	0	0		0			
+32	3:1 pollen:gram	2/28/2020	EE		a	x	x	x	0	0		0			
+32	3:1 pollen:gram	3/1/2020	SU		x	a	ax	x	5	0		0			old ball was not removed due to egss
+32	3:1 pollen:gram	3/2/2020	SU		x	x	x	x	5	0		0			
+32	3:1 pollen:gram	3/4/2020	SU		x	x	x	x	5	0		0			
+32	3:1 pollen:gram	3/5/2020	SU	1.436	x	x	x	x	6	0		0			
+32	3:1 pollen:gram	3/6/2020	SU		x	x	x	x	7	0		0			
+32	3:1 pollen:gram	3/7/2020	SU		x	x	x	x	7	0		0			
+32	3:1 pollen:gram	3/8/2020	SU		x	x	x	x	7	1		0			
+32	3:1 pollen:gram	3/9/2020	SU	1.805	x	x	x	x	8	1		0			
+32	3:1 pollen:gram	3/23/2020	SU		x	x	x	x	5	0		0			
+33	3:1 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+33	3:1 pollen:soy	2/23/2020	EE		x	a	a	a	0	0		0			
+33	3:1 pollen:soy	2/24/2020	EE		x	a	a	a	0	0		0			
+33	3:1 pollen:soy	2/25/2020	CC		x	a	?	a	0	0		0		old pollen left: maybe eggs	
+33	3:1 pollen:soy	2/26/2020	CC		x	x	?	a	0	0		0			
+33	3:1 pollen:soy	2/27/2020	CC		x	x	x	x	0	0		0			
+33	3:1 pollen:soy	2/28/2020	EE		a	x	x	x	0	0		0			
+33	3:1 pollen:soy	3/1/2020	SU		x	x	x	x	8	0		0			old ball was not removed due to egss
+33	3:1 pollen:soy	3/2/2020	SU		x	x	x	x	8	0		0			
+33	3:1 pollen:soy	3/4/2020	SU		x	x	x	x	12	0		0			
+33	3:1 pollen:soy	3/5/2020	SU	1.87	x	x	x	x	13	0		0			
+33	3:1 pollen:soy	3/6/2020	SU		x	x	x	x	13	0		0			
+33	3:1 pollen:soy	3/7/2020	SU		x	x	x	x	13	0		0			
+33	3:1 pollen:soy	3/8/2020	SU		x	x	x	x	13	0		0			
+33	3:1 pollen:soy	3/9/2020	SU	1.87	x	x	x	x	13	0		1			
+33	3:1 pollen:soy	3/23/2020	SU		x	x	x	x	9	0		0			
+34	1:3 pollen:gram	2/22/2020	SU		a	a	a	a	0	0		0			
+34	1:3 pollen:gram	2/23/2020	EE		a	x	a	a	0	0		0			
+34	1:3 pollen:gram	2/24/2020	EE		x	x	?	a	0	0		0	x		
+34	1:3 pollen:gram	2/25/2020	CC		x	x	?	a	0	0		0		old pollen left: maybe eggs	
+34	1:3 pollen:gram	2/26/2020	CC		x	x	x	a	0	0		0			
+34	1:3 pollen:gram	2/27/2020	CC		x	x	x	a	0	0		0			
+34	1:3 pollen:gram	2/28/2020	EE		a	x	x	x	0	0		0			
+34	1:3 pollen:gram	3/1/2020	SU	1.454	x	x	x	x	4	0		0			
+34	1:3 pollen:gram	3/2/2020	SU		x	x	x	x	4	0		0			
+34	1:3 pollen:gram	3/4/2020	SU		x	a	x	x	4	0		0			
+34	1:3 pollen:gram	3/5/2020	SU	1.82	x	a	x	x	4	0		1			
+34	1:3 pollen:gram	3/6/2020	SU		x	x	x	x	4	0		0			
+34	1:3 pollen:gram	3/7/2020	SU		x	x	x	x	4	0		0			
+34	1:3 pollen:gram	3/8/2020	SU		x	x	x	x	4	0		0			
+34	1:3 pollen:gram	3/9/2020	SU	1.817	x	a	x	x	4	0		0			
+34	1:3 pollen:gram	3/23/2020	SU		x	x	x	x	4	0		0			
+35	1:3 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+35	1:3 pollen:soy	2/23/2020	EE		a	a	a	a	0	0		0			
+35	1:3 pollen:soy	2/24/2020	EE		a	a	a	a	0	0		0			
+35	1:3 pollen:soy	2/25/2020	CC		a	a	a	a	0	0		0			
+35	1:3 pollen:soy	2/26/2020	CC		a	a	a	a	0	0		0			
+35	1:3 pollen:soy	2/27/2020	CC		a	a	a	a	0	0		0			
+35	1:3 pollen:soy	2/28/2020	EE		a	a	a	a	0	0		0			
+35	1:3 pollen:soy	3/1/2020	SU	1.451	a	a	a	a	0	0		1			
+35	1:3 pollen:soy	3/2/2020	SU		a	a	a	a	0	0		0			
+35	1:3 pollen:soy	3/4/2020	SU		x	a	a	a	0	0		0			
+35	1:3 pollen:soy	3/5/2020	SU	1.828	x	a	a	a	0	0		0			
+35	1:3 pollen:soy	3/6/2020	SU		x	a	a	a	0	0		0			
+35	1:3 pollen:soy	3/7/2020	SU		a	a	a	a	0	0		0			
+35	1:3 pollen:soy	3/8/2020	SU		x	a	a	a	0	0		1			
+35	1:3 pollen:soy	3/9/2020	SU		x	a	a	x	0	0		0		larvae present?	old ball not removed
+35	1:3 pollen:soy	3/23/2020	SU		a	a	a	a	0	0		0			
+36	100% pollen	2/22/2020	SU		a	a	a	a	0	0		0			
+36	100% pollen	2/23/2020	EE		a	a	a	a	0	0		0			
+36	100% pollen	2/24/2020	EE		a	x	x	a	0	0		0			
+36	100% pollen	2/25/2020	CC		x	x	x	x	0	0		0		old pollen left: eggs	
+36	100% pollen	2/26/2020	CC		x	x	x	x	0	0		0			
+36	100% pollen	2/27/2020	CC		x	x	x	x	0	0		0			
+36	100% pollen	2/28/2020	EE		a	x	x	x	0	0		0			
+36	100% pollen	3/1/2020	SU		x	a	x	x	7	0		0			old ball was not removed due to egss
+36	100% pollen	3/2/2020	SU		x	x	x	x	8	0		0			
+36	100% pollen	3/4/2020	SU		x	x	x	x	9	0		0			
+36	100% pollen	3/5/2020	SU		x	x	x	x	11	2		0			old ball not removed 
+36	100% pollen	3/6/2020	SU		x	x	x	x	11	2		0			
+36	100% pollen	3/7/2020	SU		x	x	x	x	12	2		0			
+36	100% pollen	3/8/2020	SU		x	x	x	x	12	2		0			
+36	100% pollen	3/9/2020	SU	1.668	x	x	x	x	13	4	1	0			
+36	100% pollen	3/23/2020	SU		x	a	x	x	8	0		0			
+37	100% gram	2/22/2020	SU		a	a	a	a	0	0		0			
+37	100% gram	2/23/2020	EE		a	a	a	a	0	0		0			
+37	100% gram	2/24/2020	EE		a	a	a	a	0	0		0		refilled nectar	
+37	100% gram	2/25/2020	CC		a	x	a	a	0	0		0			
+37	100% gram	2/26/2020	CC		x	a	a	a	0	0		0			
+37	100% gram	2/27/2020	CC		x	a	a	a	0	0		0			
+37	100% gram	2/28/2020	EE		a	a	a	a	0	0		0			
+37	100% gram	3/1/2020	SU	1.704	x	a	a	a	0	0		0			
+37	100% gram	3/2/2020	SU		x	a	x	a	0	0		0			
+37	100% gram	3/4/2020	SU		x	a	a	a	0	0		0			
+37	100% gram	3/5/2020	SU	1.804	x	a	x	a	0	0		0			
+37	100% gram	3/6/2020	SU		x	a	x	a	0	0		0			
+37	100% gram	3/7/2020	SU		x	a	x	a	0	0		0			
+37	100% gram	3/8/2020	SU		x	a	x	a	0	0		0			
+37	100% gram	3/9/2020	SU		x	a	x	x	0	0		1		larvae present?	old ball not removed
+37	100% gram	3/23/2020	SU		a	a	a	x	0	0		0		larvae present?	
+38	100% soy	2/22/2020	SU		a	a	a	a	0	0		0			
+38	100% soy	2/23/2020	EE		a	a	a	a	0	0		0			
+38	100% soy	2/24/2020	EE		x	a	a	a	0	0		0			
+38	100% soy	2/25/2020	CC		a	a	a	a	0	0		0			
+38	100% soy	2/26/2020	CC		a	a	a	a	0	0		0			
+38	100% soy	2/27/2020	CC		a	a	a	a	0	0		0			
+38	100% soy	2/28/2020	EE		a	a	a	a	0	0		0			
+38	100% soy	3/1/2020	SU	1.705	a	a	a	a	0	0		0			
+38	100% soy	3/2/2020	SU		x	a	a	a	0	0		0			
+38	100% soy	3/4/2020	SU		x	a	a	a	0	0		0			
+38	100% soy	3/5/2020	SU	1.758	x	a	a	a	0	0		0			
+38	100% soy	3/6/2020	SU		x	a	a	a	0	0		0			
+38	100% soy	3/7/2020	SU		x	a	a	x	0	0		0		larvae present?	
+38	100% soy	3/8/2020	SU		x	a	a	x	0	0		0		larvae present?	
+38	100% soy	3/9/2020	SU		x	a	a	x	0	0		0		larvae present?	old ball not removed
+38	100% soy	3/23/2020	SU		a	a	a	x	0	0		0		larvae present?	
+39	3:1 pollen:gram	2/22/2020	SU		a	a	a	a	0	0		0			
+39	3:1 pollen:gram	2/23/2020	EE		x	a	a	a	0	0		0			
+39	3:1 pollen:gram	2/24/2020	EE		x	x	a	a	0	0		0			
+39	3:1 pollen:gram	2/25/2020	CC		x	x	a	a	0	0		0		old pollen left: nectar pot	
+39	3:1 pollen:gram	2/26/2020	CC		x	x	a	a	0	0		0			
+39	3:1 pollen:gram	2/27/2020	CC		x	x	x	x	0	0		0			
+39	3:1 pollen:gram	2/28/2020	EE		a	x	x	x	0	0		0			
+39	3:1 pollen:gram	3/1/2020	SU		x	x	x	x	6	0		0			old ball was not removed due to egss
+39	3:1 pollen:gram	3/2/2020	SU		x	a	x	x	6	0		0			
+39	3:1 pollen:gram	3/4/2020	SU		x	x	x	x	6	0		0			
+39	3:1 pollen:gram	3/5/2020	SU	1.847	x	x	x	x	6	0		0			
+39	3:1 pollen:gram	3/6/2020	SU		x	x	x	x	6	0		0			
+39	3:1 pollen:gram	3/7/2020	SU		x	x	x	x	6	0		0			
+39	3:1 pollen:gram	3/8/2020	SU		x	x	x	x	7	0		0			
+39	3:1 pollen:gram	3/9/2020	SU	1.854	x	x	x	x	7	0		0			
+39	3:1 pollen:gram	3/23/2020	SU		x	x	x	x	6	0		0			
+40	3:1 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+40	3:1 pollen:soy	2/23/2020	EE		x	a	a	a	0	0		0			
+40	3:1 pollen:soy	2/24/2020	EE		x	a	a	a	0	0		0			
+40	3:1 pollen:soy	2/25/2020	CC		x	x	x	a	0	0		0		old pollen left:eggs	
+40	3:1 pollen:soy	2/26/2020	CC		x	a	x	a	0	0		0			
+40	3:1 pollen:soy	2/27/2020	CC		x	x	x	a	0	0		0			
+40	3:1 pollen:soy	2/28/2020	EE		a	x	x	x	0	0		0			
+40	3:1 pollen:soy	3/1/2020	SU		x	x	x	x	4	0		0			old ball was not removed due to egss
+40	3:1 pollen:soy	3/2/2020	SU		x	a	x	x	4	0		0			
+40	3:1 pollen:soy	3/4/2020	SU		x	x	x	x	6	0		0			
+40	3:1 pollen:soy	3/5/2020	SU	1.654	x	x	x	x	7	0		0			
+40	3:1 pollen:soy	3/6/2020	SU		x	x	x	x	7	0		0			
+40	3:1 pollen:soy	3/7/2020	SU		x	x	x	x	7	0		0			egg laynig stopped In mostly boxes 
+40	3:1 pollen:soy	3/8/2020	SU		x	x	x	x	7	0		0			
+40	3:1 pollen:soy	3/9/2020	SU	1.885	x	x	x	x	7	0		0			
+40	3:1 pollen:soy	3/23/2020	SU		x	x	x	x	5	0		0			
+41	1:3 pollen:gram	2/22/2020	SU		a	a	a	a	0	0		0			
+41	1:3 pollen:gram	2/23/2020	EE		a	a	a	a	0	0		0			
+41	1:3 pollen:gram	2/24/2020	EE		a	a	a	a	0	0		0			
+41	1:3 pollen:gram	2/25/2020	CC		a	a	a	a	0	0		0			
+41	1:3 pollen:gram	2/26/2020	CC		x	a	a	a	0	0		0			
+41	1:3 pollen:gram	2/27/2020	CC		x	a	a	a	0	0		0			
+41	1:3 pollen:gram	2/28/2020	EE		a	a	a	a	0	0		0			
+41	1:3 pollen:gram	3/1/2020	SU	1.833	a	a	a	a	0	0		0			
+41	1:3 pollen:gram	3/2/2020	SU		x	a	a	a	0	0		0			
+41	1:3 pollen:gram	3/4/2020	SU		x	x	a	a	0	0		0			
+41	1:3 pollen:gram	3/5/2020	SU	1.74	a	a	a	a	0	0		0			
+41	1:3 pollen:gram	3/6/2020	SU		x	a	a	a	0	0		0			
+41	1:3 pollen:gram	3/7/2020	SU		x	a	a	a	0	0		0			
+41	1:3 pollen:gram	3/8/2020	SU		x	a	a	a	0	0		0			
+41	1:3 pollen:gram	3/9/2020	SU		x	x	a	x	0	0		0		larvae present?	old ball not removed
+41	1:3 pollen:gram	3/23/2020	SU		a	x	a	a	0	0		0			
+42	1:3 pollen:soy	2/22/2020	SU		a	a	a	a	0	0		0			
+42	1:3 pollen:soy	2/23/2020	EE		x	a	a	a	0	0		0			
+42	1:3 pollen:soy	2/24/2020	EE		x	a	a	a	0	0	1	0			
+42	1:3 pollen:soy	2/25/2020	CC		x	x	a	a	0	0		0		old pollen left: nectar pot	
+42	1:3 pollen:soy	2/26/2020	CC		x	x	a	a	0	0		0			
+42	1:3 pollen:soy	2/27/2020	CC		x	x	a	a	0	0		0			
+42	1:3 pollen:soy	2/28/2020	EE		a	a	a	a	0	0		0			
+42	1:3 pollen:soy	3/1/2020	SU	1.784	x	a	x	x	0	0		0		larvae present?	
+42	1:3 pollen:soy	3/2/2020	SU		a	a	x	x	0	0		0		larvae present?	
+42	1:3 pollen:soy	3/4/2020	SU		x	a	a	x	1	0		0			
+42	1:3 pollen:soy	3/5/2020	SU	1.782	x	x	a	x	1	0		0			
+42	1:3 pollen:soy	3/6/2020	SU		x	x	a	x	1	0		0			
+42	1:3 pollen:soy	3/7/2020	SU		x	a	a	x	1	0		0			
+42	1:3 pollen:soy	3/8/2020	SU		x	a	a	x	1	0		1			
+42	1:3 pollen:soy	3/9/2020	SU	1.831	x	a	a	a	0	0		1			
+42	1:3 pollen:soy	3/23/2020	SU		a	a	x	a	0	0		0			
+43	100% pollen	3/2/2020	SU		x	a	a	a	0	0		0			
+43	100% pollen	3/4/2020	SU		x	a	a	x	3	0		0			
+43	100% pollen	3/5/2020	SU		x	x	x	x	4	0		0			old ball not removed 
+43	100% pollen	3/6/2020	SU		x	a	x	x	5	0		0			
+43	100% pollen	3/7/2020	SU		x	x	x	x	6	0		0			
+43	100% pollen	3/8/2020	SU		x	x	x	x	7	0		0			
+43	100% pollen	3/9/2020	SU		x	x	x	x	8	0		0			"cup, old ball not removed"
+43	100% pollen	3/23/2020	SU		x	x	x	x	1	0		0			
+44	100% pollen	3/2/2020	SU		a	a	a	a	0	0		0			
+44	100% pollen	3/4/2020	SU		x	a	x	x	1	0		0			
+44	100% pollen	3/5/2020	SU		x	a	a	x	2	0		0			old ball not removed 
+44	100% pollen	3/6/2020	SU		x	a	a	x	3	0		0			
+44	100% pollen	3/7/2020	SU		x	x	x	x	4	0		0			
+44	100% pollen	3/8/2020	SU		x	x	x	x	5	0		1			
+44	100% pollen	3/9/2020	SU	1.697	x	x	x	x	6	0		0			
+44	100% pollen	3/23/2020	SU		x	x	x	a	0	0		0			
+45	3:1 pollen:gram	3/2/2020	SU		x	a	x	a	0	0		0			
+45	3:1 pollen:gram	3/4/2020	SU		x	a	x	x	1	0		0			
+45	3:1 pollen:gram	3/5/2020	SU		x	x	x	x	1	0		0			old ball not removed 
+45	3:1 pollen:gram	3/6/2020	SU		x	x	x	x	1	0		0			
+45	3:1 pollen:gram	3/7/2020	SU		x	x	x	x	2	0		0			
+45	3:1 pollen:gram	3/8/2020	SU		x	x	x	x	3	0		1			
+45	3:1 pollen:gram	3/9/2020	SU		x	a	x	x	4	0		0			"cup, old ball not removed"
+45	3:1 pollen:gram	3/23/2020	SU		x	a	x	a	0	0		0			
+46	3:1 pollen:gram	3/2/2020	SU		x	x	a	a	0	0		0			
+46	3:1 pollen:gram	3/4/2020	SU		x	x	x	a	0	0		0			
+46	3:1 pollen:gram	3/5/2020	SU		x	x	x	a	0	0		0			old ball not removed 
+46	3:1 pollen:gram	3/6/2020	SU		x	x	x	a	0	0		1			
+46	3:1 pollen:gram	3/7/2020	SU		x	x	x	x	3	0		0			
+46	3:1 pollen:gram	3/8/2020	SU		x	x	x	x	4	0		0			
+46	3:1 pollen:gram	3/9/2020	SU		x	x	x	x	6	0		0			"cup, old ball not removed"
+46	3:1 pollen:gram	3/23/2020	SU		x	x	x	a	0	0		0			
+47	3:1 pollen:soy	3/2/2020	SU		x	x	a	a	0	0		0			
+47	1:3 pollen:gram	3/2/2020	SU		x	x	a	a	0	0		0			
+47	3:1 pollen:soy	3/4/2020	SU		x	x	a	a	0	0		0			
+47	3:1 pollen:soy	3/5/2020	SU		x	x	a	a	0	0		0			old ball not removed 
+47	3:1 pollen:soy	3/6/2020	SU		x	x	x	x	0	0		0			
+47	3:1 pollen:soy	3/7/2020	SU		x	x	a	x	1	0		0			
+47	3:1 pollen:soy	3/8/2020	SU		x	x	a	x	1	0		0			
+47	3:1 pollen:soy	3/9/2020	SU		x	x	x	x	2	0		0			"cup, old ball not removed"
+47	3:1 pollen:soy	3/23/2020	SU		x	x	x	x	0	0		0		larvae present?	
+48	3:1 pollen:soy	3/2/2020	SU		x	x	a	a	0	0		0			
+48	3:1 pollen:soy	3/4/2020	SU		x	x	x	x	0	0		0			
+48	3:1 pollen:soy	3/5/2020	SU		x	x	x	a	0	0		0			"old ball not removed, cup on  ball  "
+48	3:1 pollen:soy	3/6/2020	SU		x	x	x	x	0	0		0		larvae present?	
+48	3:1 pollen:soy	3/7/2020	SU		x	x	x	x	1	0		0			
+48	3:1 pollen:soy	3/8/2020	SU		x	x	x	x	1	0		0			
+48	3:1 pollen:soy	3/9/2020	SU	1.735	x	x	x	x	1	0		0			
+48	3:1 pollen:soy	3/23/2020	SU		x	x	x	x	0	0		0		larvae present?	
+49	1:3 pollen:gram	3/4/2020	SU		x	x	x	x	1	0		0			
+49	1:3 pollen:gram	3/5/2020	SU		x	x	x	x	4	0		0			cup on  ball
+49	1:3 pollen:gram	3/6/2020	SU		x	x	x	x	5	0		0			
+49	1:3 pollen:gram	3/7/2020	SU		x	x	x	x	5	0		0			
+49	1:3 pollen:gram	3/8/2020	SU		x	x	x	x	6	0		0			
+49	1:3 pollen:gram	3/9/2020	SU	1.723	x	x	x	x	6	0		0			
+49	1:3 pollen:gram	3/23/2020	SU		x	x	a	x	1	0		0			
+50	1:3 pollen:gram	3/2/2020	SU		x	x	a	a	0	0		0			
+50	1:3 pollen:gram	3/4/2020	SU		x	x	a	a	0	0		0			
+50	1:3 pollen:gram	3/5/2020	SU		x	x	x	a	0	0		0			old ball not removed 
+50	1:3 pollen:gram	3/6/2020	SU		x	x	x	a	0	0		0			
+50	1:3 pollen:gram	3/7/2020	SU		x	x	x	a	0	0		0			
+50	1:3 pollen:gram	3/8/2020	SU		x	x	x	x	0	0		0		larvae present?	
+50	1:3 pollen:gram	3/9/2020	SU	1.516	x	x	x	x	3	0		0			
+50	1:3 pollen:gram	3/23/2020	SU		x	x	a	a	0	0		0			
+51	1:3 pollen:soy	3/2/2020	SU		x	x	a	a	0	0		0			
+51	1:3 pollen:soy	3/4/2020	SU		x	x	a	a	0	0		0			
+51	1:3 pollen:soy	3/5/2020	SU		x	x	x	a	0	0		0			cup on  ball
+51	1:3 pollen:soy	3/6/2020	SU		x	a	x	a	0	0		0			
+51	1:3 pollen:soy	3/7/2020	SU		x	a	x	x	1	0		0			
+51	1:3 pollen:soy	3/8/2020	SU		x	a	x	x	2	0		0			
+51	1:3 pollen:soy	3/9/2020	SU	1.542	x	x	x	x	4	0		1			
+51	1:3 pollen:soy	3/23/2020	SU		x	a	x	a	0	0		0			
+52	1:3 pollen:soy	3/2/2020	SU		x	a	a	a	0	0		0			
+52	1:3 pollen:soy	3/4/2020	SU		a	a	a	a	0	0		0			
+52	1:3 pollen:soy	3/5/2020	SU		x	a	a	a	0	0		0			old ball not removed 
+52	1:3 pollen:soy	3/6/2020	SU		x	a	a	a	0	0		0			
+52	1:3 pollen:soy	3/7/2020	SU		x	a	a	x	0	0		0		larvae present?	
+52	1:3 pollen:soy	3/8/2020	SU		x	x	x	x	0	0		0		larvae present?	
+52	1:3 pollen:soy	3/9/2020	SU		x	x	x	x	0	0		0		larvae present?	old ball not removed
+52	1:3 pollen:soy	3/23/2020	SU		a	a	a	a	0	0		0			
+53	1:1pollen:gram	3/4/2020	SU		x	a	x	x	1	0		0			
+53	1:1pollen:gram	3/5/2020	SU		x	x	x	x	2	0		0			cup on  ball
+53	1:1pollen:gram	3/6/2020	SU		x	x	x	x	4	0		0			old ball not removed 
+53	1:1pollen:gram	3/7/2020	SU		x	x	x	x	4	0		0			
+53	1:1pollen:gram	3/8/2020	SU		x	x	x	x	5	0		0			
+53	1:1pollen:gram	3/9/2020	SU		x	x	x	x	7	0		0			
+53	1:1pollen:gram	3/23/2020	SU		x	a	x	a	0	0		0			
+54	1:1pollen:gram	3/4/2020	SU		x	x	a	a	0	0		0			
+54	1:1pollen:gram	3/5/2020	SU		x	x	a	a	0	0		0			
+54	1:1pollen:gram	3/6/2020	SU		x	x	x	x	0	0		0		larvae present?	old ball not removed 
+54	1:1pollen:gram	3/7/2020	SU		x	x	x	x	2	0		0			
+54	1:1pollen:gram	3/8/2020	SU		x	x	x	x	4	0		0			
+54	1:1pollen:gram	3/9/2020	SU		x	x	x	x	5	0		0			
+54	1:1pollen:gram	3/23/2020	SU		x	x	a	a	0	0		0			
+55	1:1pollen:gram	3/4/2020	SU		x	a	x	a	0	0		0			
+55	1:1pollen:gram	3/5/2020	SU		x	a	x	a	0	0		0			cup on  ball
+55	1:1pollen:gram	3/6/2020	SU		x	a	x	a	0	0		0			
+55	1:1pollen:gram	3/7/2020	SU		x	x	x	x	1	0		0			
+55	1:1pollen:gram	3/8/2020	SU		x	x	x	x	1	0		1			
+55	1:1pollen:gram	3/9/2020	SU		x	x	x	x	1	0		1			
+55	1:1pollen:gram	3/23/2020	SU		a	a	a	a	0	0		0			
+56	1:1pollen:gram	3/4/2020	SU		x	x	a	a	0	0		0			
+56	1:1pollen:gram	3/5/2020	SU		x	a	x	a	0	0		0			cup on  ball
+56	1:1pollen:gram	3/6/2020	SU		x	a	x	a	0	0		0			cup on  ball
+56	1:1pollen:gram	3/7/2020	SU		x	a	a	x	0	0		0		larvae present?	
+56	1:1pollen:gram	3/8/2020	SU		x	x	a	x	0	0		0		larvae present?	
+56	1:1pollen:gram	3/9/2020	SU		x	x	a	x	3	0		0			
+56	1:1pollen:gram	3/23/2020	SU		x	a	x	a	0	0		0			
+57	1:1pollen:gram	3/5/2020	SU		x	a	x	a	0	0		0			cup on  ball
+57	1:1pollen:gram	3/6/2020	SU		x	a	x	a	0	0		0			cup on  ball
+57	1:1pollen:gram	3/7/2020	SU		x	x	x	x	1	0		0			Note
+57	1:1pollen:gram	3/8/2020	SU		x	x	x	x	3	0		0			old ball not removed
+57	1:1pollen:gram	3/9/2020	SU		x	x	x	x	8	0		0			
+58	1:1pollen:gram	3/4/2020	SU		x	x	a	a	0	0		0			
+58	1:1pollen:gram	3/5/2020	SU		x	x	x	a	0	0		0			cup on  ball
+58	1:1pollen:gram	3/6/2020	SU		x	x	a	a	0	0		0			old +P777:P782ball not removed 
+58	1:1pollen:gram	3/7/2020	SU		x	x	a	x	0	0		0		larvae present?	
+58	1:1pollen:gram	3/8/2020	SU		x	x	x	a	0	0		0			cup on ball   
+58	1:1pollen:gram	3/9/2020	SU		x	x	x	x	2	0		0			
+58	1:1pollen:gram	3/23/2020	SU		x	x	a	a	0	0		0			
+59	1:1pollen:gram	3/4/2020	SU		x	a	a	a	0	0		0			
+59	1:1pollen:gram	3/5/2020	SU		x	a	a	a	0	0		0			cup on  ball
+59	1:1pollen:gram	3/6/2020	SU		x	x	a	a	0	0		0			old ball not removed 
+59	1:1pollen:gram	3/7/2020	SU		x	a	a	a	0	0		0			
+59	1:1pollen:gram	3/8/2020	SU		x	a	a	a	0	0		0			
+59	1:1pollen:gram	3/9/2020	SU		x	x	x	x	1	0		0			
+59	1:1pollen:gram	3/23/2020	SU		a	a	a	a	0	0		0			
+60	1:1pollen:gram	3/4/2020	SU		a	a	a	a	0	0		0			
+60	1:1pollen:gram	3/5/2020	SU		a	a	a	a	0	0		0			
+60	1:1pollen:gram	3/6/2020	SU		a	a	a	a	0	0		1			old ball not removed 
+60	1:1pollen:gram	3/7/2020	SU		x	a	a	a	0	0		0			
+60	1:1pollen:gram	3/8/2020	SU		x	a	a	a	0	0		0			
+60	1:1pollen:gram	3/9/2020	SU		x	x	x	a	0	0		0			
+60	1:1pollen:gram	3/23/2020	SU		a	a	a	a	0	0		0			
+61	1:1pollen:soy	3/4/2020	SU		x	x	x	a	0	0		0			
+61	1:1pollen:soy	3/5/2020	SU		x	x	x	a	0	0		0			
+61	1:1pollen:soy	3/6/2020	SU		x	x	x	x	1	0		0			old ball not removed 
+61	1:1pollen:soy	3/7/2020	SU		x	x	x	x	1	0		0			
+61	1:1pollen:soy	3/8/2020	SU		x	x	x	x	3	0		0			
+61	1:1pollen:soy	3/9/2020	SU		x	x	x	x	3	0		0			
+61	1:1pollen:soy	3/23/2020	SU		x	x	a	a	0	0		0			
+62	1:1pollen:soy	3/4/2020	SU		x	x	a	a	0	0		0			
+62	1:1pollen:soy	3/5/2020	SU		x	x	a	a	0	0		1			
+62	1:1pollen:soy	3/6/2020	SU		x	x	a	a	0	0		0			old ball not removed 
+62	1:1pollen:soy	3/7/2020	SU		x	x	a	a	0	0		0			
+62	1:1pollen:soy	3/8/2020	SU		x	x	a	a	0	0		0			
+62	1:1pollen:soy	3/9/2020	SU		x	x	a	a	0	0		0			
+62	1:1pollen:soy	3/23/2020	SU		x	a	a	a	0	0		0			
+63	1:1pollen:soy	3/4/2020	SU		a	a	a	a	0	0		0			
+63	1:1pollen:soy	3/5/2020	SU		a	a	a	a	0	0		1			
+63	1:1pollen:soy	3/6/2020	SU		x	x	a	a	0	0		0			old ball not removed 
+63	1:1pollen:soy	3/7/2020	SU		x	x	a	a	0	0		0			
+63	1:1pollen:soy	3/8/2020	SU		x	x	a	x	0	0		0		larvae present?	
+63	1:1pollen:soy	3/9/2020	SU		x	x	a	x	0	0		0		larvae present?	
+63	1:1pollen:soy	3/23/2020	SU		a	a	a	a	0	0		0			
+64	1:1pollen:soy	3/4/2020	SU		x	a	a	a	0	0		0			
+64	1:1pollen:soy	3/5/2020	SU		x	x	a	a	0	0		2			
+64	1:1pollen:soy	3/6/2020	SU		x	x	a	a	0	0		0			old ball not removed 
+64	1:1pollen:soy	3/7/2020	SU		x	x	a	a	0	0		0			
+64	1:1pollen:soy	3/8/2020	SU		x	x	a	a	0	0		0			
+64	1:1pollen:soy	3/9/2020	SU		x	x	a	x	0	0		0		larvae present?	
+64	1:1pollen:soy	3/23/2020	SU		x	a	a	a	0	0		0			
+65	1:1pollen:soy	3/5/2020	SU		x	a	a	a	0	0		0			
+65	1:1pollen:soy	3/6/2020	SU		x	a	a	a	0	0		0			
+65	1:1pollen:soy	3/7/2020	SU		x	x	a	a	0	0		0			
+65	1:1pollen:soy	3/8/2020	SU		x	x	a	a	0	0		0			old ball not removed
+65	1:1pollen:soy	3/9/2020	SU		x	a	a	a	0	0		0			
+66	1:1pollen:soy	3/4/2020	SU		x	x	a	a	0	0		0			
+66	1:1pollen:soy	3/5/2020	SU		x	x	a	a	0	0		1			
+66	1:1pollen:soy	3/6/2020	SU		x	x	a	a	0	0		0			old ball not removed 
+66	1:1pollen:soy	3/7/2020	SU		x	x	x	a	0	0		0			cup on ball   
+66	1:1pollen:soy	3/8/2020	SU		x	x	x	x	0	0		0		larvae present?	
+66	1:1pollen:soy	3/9/2020	SU		x	x	x	x	1	0		0			
+66	1:1pollen:soy	3/23/2020	SU		x	x	a	a	0	0		0			
+67	1:1pollen:soy	3/4/2020	SU		x	x	a	a	0	0		0			
+67	1:1pollen:soy	3/5/2020	SU		x	x	a	a	0	0		2			
+67	1:1pollen:soy	3/6/2020	SU		x	x	a	a	0	0		0			old ball not removed 
+67	1:1pollen:soy	3/7/2020	SU		x	x	a	a	0	0		0			
+67	1:1pollen:soy	3/8/2020	SU		x	x	a	a	0	0		0			
+67	1:1pollen:soy	3/9/2020	SU		x	x	a	x	0	0		0		larvae present?	
+67	1:1pollen:soy	3/23/2020	SU		a	a	a	a	0	0		0			
+68	1:1pollen:soy	3/4/2020	SU		x	x	a	a	0	0		0			
+68	1:1pollen:soy	3/5/2020	SU		x	x	x	a	0	0		0			
+68	1:1pollen:soy	3/6/2020	SU		x	a	a	x	0	0		0		larvae present?	old ball not removed 
+68	1:1pollen:soy	3/7/2020	SU		x	x	a	a	0	0		0			
+68	1:1pollen:soy	3/8/2020	SU		x	x	a	a	0	0		0			
+68	1:1pollen:soy	3/9/2020	SU		x	x	a	a	0	0		0			
+68	1:1pollen:soy	3/23/2020	SU		x	x	a	a	0	0		0			
+69	100% soy + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+69	100% soy + lipid	3/5/2020	SU		a	a	a	a	0	0		0			
+69	100% soy + lipid	3/6/2020	SU		x	x	a	x	0	0		0		larvae present?	
+69	100% soy + lipid	3/7/2020	SU		x	x	x	x	1	0		0			
+69	100% soy + lipid	3/8/2020	SU		x	x	x	x	2	0		0			old ball not removed
+69	100% soy + lipid	3/9/2020	SU		x	x	x	x	2	0		0			
+69	100% soy + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+70	100% soy + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+70	100% soy + lipid	3/5/2020	SU		a	a	a	a	0	0		0			
+70	100% soy + lipid	3/6/2020	SU		x	x	a	a	0	0		0			
+70	100% soy + lipid	3/7/2020	SU		x	a	a	a	0	0		0			
+70	100% soy + lipid	3/8/2020	SU		x	a	a	a	0	0		0			old ball not removed
+70	100% soy + lipid	3/9/2020	SU		x	a	a	a	0	0		0			
+70	100% soy + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+71	100% soy + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+71	100% soy + lipid	3/5/2020	SU		a	a	a	a	0	0		1			
+71	100% soy + lipid	3/6/2020	SU		x	a	a	a	0	0		0			
+71	100% soy + lipid	3/7/2020	SU		x	a	a	a	0	0		0			
+71	100% soy + lipid	3/8/2020	SU		x	x	x	a	0	0		0			"cup, old ball not removed"
+71	100% soy + lipid	3/9/2020	SU		x	x	x	x	0	0		0		larvae present?	"cup, on ball "
+71	100% soy + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+72	100% soy + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+72	100% soy + lipid	3/5/2020	SU		a	a	a	a	0	0		0			
+72	100% soy + lipid	3/6/2020	SU		x	a	a	a	0	0		0			
+72	100% soy + lipid	3/7/2020	SU		x	a	a	a	0	0		0			
+72	100% soy + lipid	3/8/2020	SU		x	a	a	a	0	0		0			old ball not removed
+72	100% soy + lipid	3/9/2020	SU		x	a	a	a	0	0		0			
+72	100% soy + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+73	100% soy + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+73	100% soy + lipid	3/5/2020	SU		a	a	a	a	0	0		0			
+73	100% soy + lipid	3/6/2020	SU		x	a	a	a	0	0		0			
+73	100% soy + lipid	3/7/2020	SU		x	a	a	a	0	0		0			
+73	100% soy + lipid	3/8/2020	SU		x	a	a	a	0	0		0			old ball not removed
+73	100% soy + lipid	3/9/2020	SU		x	a	a	a	0	0		0			
+73	100% soy + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+74	100% soy + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+74	100% soy + lipid	3/5/2020	SU		a	a	a	a	0	0		2			
+74	100% soy + lipid	3/6/2020	SU		x	x	a	a	0	0		0			
+74	100% soy + lipid	3/7/2020	SU		x	a	a	a	0	0		0			
+74	100% soy + lipid	3/8/2020	SU		x	a	a	a	0	0		0			old ball not removed
+74	100% soy + lipid	3/9/2020	SU		x	a	a	a	0	0		0			
+74	100% soy + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+75	100% gram + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+75	100% gram + lipid	3/5/2020	SU		x	x	a	a	0	0		0			cup on  ball
+75	100% gram + lipid	3/6/2020	SU		x	x	a	x	1	0		0			
+75	100% gram + lipid	3/7/2020	SU		x	a	a	a	0	0		0			
+75	100% gram + lipid	3/8/2020	SU		x	x	x	a	0	0		0			"cup, old ball not removed"
+75	100% gram + lipid	3/9/2020	SU		x	a	x	a	0	0		0			"cup, on ball "
+75	100% gram + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+76	100% gram + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+76	100% gram + lipid	3/5/2020	SU		x	x	a	a	0	0		0			
+76	100% gram + lipid	3/6/2020	SU		x	x	a	a	0	0		1			
+76	100% gram + lipid	3/7/2020	SU		x	x	a	a	0	0		0			
+76	100% gram + lipid	3/8/2020	SU		x	x	a	a	0	0		0			old ball not removed
+76	100% gram + lipid	3/9/2020	SU		x	a	a	a	0	0		0			
+76	100% gram + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+77	100% gram + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+77	100% gram + lipid	3/5/2020	SU		x	a	a	a	0	0		3			
+77	100% gram + lipid	3/6/2020	SU		a	a	a	a	0	0		1			
+77	100% gram + lipid	3/7/2020	SU		x	x	a	a	0	0		0			
+77	100% gram + lipid	3/8/2020	SU		x	x	a	a	0	0		0			old ball not removed
+77	100% gram + lipid	3/9/2020	SU		x	a	a	a	0	0		0			
+77	100% gram + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+78	100% gram + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+78	100% gram + lipid	3/5/2020	SU		x	a	x 	a	0	0		0			
+78	100% gram + lipid	3/6/2020	SU		a	a	a	a	0	0		0			
+78	100% gram + lipid	3/7/2020	SU		x	a	a	a	0	0		0			
+78	100% gram + lipid	3/8/2020	SU		x	a	a	a	0	0		0			old ball not removed
+78	100% gram + lipid	3/9/2020	SU		x	a	a	a	0	0		0			
+78	100% gram + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+79	100% gram + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+79	100% gram + lipid	3/5/2020	SU		x	a	a	a	0	0		0			
+79	100% gram + lipid	3/6/2020	SU		a	a	a	a	0	0		0			
+79	100% gram + lipid	3/7/2020	SU		x	a	a	a	0	0		0			
+79	100% gram + lipid	3/8/2020	SU		x	a	a	a	0	0		0			old ball not removed
+79	100% gram + lipid	3/9/2020	SU		x	a	a	a	0	0		0			
+79	100% gram + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
+80	100% gram + lipid	3/2/2020	SU		a	a	a	a	0	0		0			
+80	100% gram + lipid	3/5/2020	SU		x	a	a	a	0	0		2			
+80	100% gram + lipid	3/6/2020	SU		a	a	a	a	0	0		0			
+80	100% gram + lipid	3/7/2020	SU		x	a	a	a	0	0		0			
+80	100% gram + lipid	3/8/2020	SU		x	a	a	a	0	0		0			old ball not removed
+80	100% gram + lipid	3/9/2020	SU		x	a	a	a	0	0		0			
+80	100% gram + lipid	3/23/2020	SU		a	a	a	a	0	0		0			
